@@ -1,0 +1,11 @@
+.DS_Store
+.env
+/node_modules/
+/dist/
+*.db
+*.db-shm
+*.db-wal
+
+# React Router
+/.react-router/
+/build/
